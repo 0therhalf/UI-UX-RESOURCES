@@ -71,6 +71,7 @@ Libraries, timeline builders, and interactive tools for rich animations and silk
 | **[AOS (Animate On Scroll)](https://michalsnik.github.io/aos/)** | Standalone CSS3-driven scroll animation library with minimal configuration and buttery smooth performance. | `Scroll Animation` `CSS3` `Lightweight` | [michalsnik.github.io/aos](https://michalsnik.github.io/aos/) |
 | **[Animos Editor](https://animos.app/editor)** | Web-based interactive visual timeline editor for designing, tuning, and exporting CSS keyframe animations. | `Animation Editor` `CSS Generator` | [animos.app/editor](https://animos.app/editor) |
 | **[Unicorn Studio](https://www.unicorn.studio/)** | WebGL effects and shader creator to embed interactive liquid, grain, and lighting effects without writing raw GLSL. | `WebGL` `Shaders` `Interactive` | [unicorn.studio](https://www.unicorn.studio/) |
+| **[WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/)** | Pause a lightning strike and read the shaders that draw each fork and light up the clouds. | `WebGPU` `WGSL` `L3` | [anriku-ventures.github.io/webgpu-storm-clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) |
 
 ---
 
